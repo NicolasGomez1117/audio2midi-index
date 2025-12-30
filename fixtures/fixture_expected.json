@@ -1,0 +1,17 @@
+{
+  "version": "1.0",
+  "gap_seconds": 0.8,
+  "split_pitch": 60,
+  "hands": [
+    {
+      "label": "RH",
+      "phrases": [
+        [69]
+      ]
+    },
+    {
+      "label": "LH",
+      "phrases": []
+    }
+  ]
+}
